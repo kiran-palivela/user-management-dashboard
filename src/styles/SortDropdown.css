@@ -1,0 +1,17 @@
+.sort-container{
+
+    display:flex;
+
+    gap:8px;
+
+    align-items:center;
+
+}
+
+.sort-container select{
+
+    padding:10px;
+
+    border-radius:5px;
+
+}
